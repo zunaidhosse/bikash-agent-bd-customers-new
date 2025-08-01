@@ -1,0 +1,12 @@
+/* --- Component-specific styles have been refactored into smaller files --- */
+
+/* The contents of this file were moved to the following new files:
+ * - common.css (for .btn-icon)
+ * - menu.css (for dropdown menu and theme switcher)
+ * - transactions.css (for the transaction list and grouped items)
+ * - modal.css (for all modal dialogs and their contents like history lists)
+ * - report.css (for the summary report styles)
+ * - toast.css (for toast notifications)
+ *
+ * This file is kept for reference and may be removed in a future update.
+*/

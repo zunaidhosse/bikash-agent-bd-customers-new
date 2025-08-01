@@ -1,0 +1,24 @@
+/* --- Styles for dynamically created invoice, moved from style.css --- */
+.invoice-box {
+    border: 1px solid #eee;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
+    font-size: 16px;
+    line-height: 24px;
+    font-family: 'Helvetica Neue', 'Helvetica', Helvetica, Arial, sans-serif;
+    color: #555;
+    background: white;
+    padding: 30px;
+    /* Positioned off-screen, but this is handled by inline styles in index.html */
+    /* width: 500px; */ /* Also handled by inline styles */
+}
+.invoice-header { text-align: center; margin-bottom: 20px; color: #333; }
+.invoice-box p { margin-bottom: 5px; }
+.invoice-table { width: 100%; line-height: inherit; text-align: left; border-collapse: collapse; margin: 20px 0; }
+.invoice-table th, .invoice-table td { padding: 8px; border-bottom: 1px solid #eee; }
+.invoice-table th { background: #f2f2f2; font-weight: bold; text-align: left;}
+.invoice-table tr:last-child td { border-bottom: none; }
+.invoice-totals { text-align: right; margin-top: 20px; }
+.invoice-totals p { font-size: 1.1em; margin: 5px 0; }
+.invoice-totals hr { border: 0; border-top: 1px solid #eee; margin: 5px 0; }
+.invoice-totals p:last-child { font-size: 1.2em; font-weight: bold; color: #333; }
+.invoice-footer { text-align: center; margin-top: 30px; font-style: italic; color: #888; }
